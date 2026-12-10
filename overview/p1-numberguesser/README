@@ -1,3 +1,4 @@
 - This project is a number-guesser with a secret number. The program prompts the user to guess a number and provides feedback based on if the number is too high or low. At the end, it shows the number of attempts used. You can run this project with Visual Studio Code. 
 
-How do login systems implement attempt limits and account lockout? They keep track of attempts and if the number of attempts used to login reaches a certain limit, the programs will prohibit any more attempts to login. 
+How do login systems implement attempt limits and account lockout? 
+They keep track of attempts and if the number of attempts used to login reaches a certain limit, the programs will prohibit any more attempts to login. The system also usually provides a number of attempts left for the user and if the limit is reached, the program will remove the input area or simply not attempt to match the data to let the user in. 
