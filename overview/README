@@ -1,7 +1,7 @@
 Urwah Uzair
 - Built a number-guessing program that provides feedback, keeps track of attempts, and utilizes a while loop to continuously evaluate guesses to match a secret number.
-- Developed a student-lookup tool that parses a dictionary to find student scores and add new students while computing averages, maximums, and minimums.
-- Created a menu-based game based on reusable functions to access calculations through a choice-based system.
+- Developed a student-lookup tool that parses a dictionary to find student scores and add new students while computing averages, maximums, and above-average score counts.
+- Created a menu-based game based on reusable functions with default parameter inputs and returnable values to access calculations through a choice-based system.
 
 Which Creation surprised me the most:
 A4 (Student Gradebook Lookup) surprised me the most because of its relevance to basic checkout and even healthcare, since looking up things in a system is an important way to be able to access stored-data that can consitute any number of things. 
