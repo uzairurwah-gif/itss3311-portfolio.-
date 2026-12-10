@@ -1,0 +1,3 @@
+This game program uses three reusable functions that allow a user to use their default settings or create new ones. The user accesses the functions through a number-input menu. This program can be run through Visual Studio Code. 
+
+How do loyalty programs decide when a customer moves up a tier? They assign points to each tracked activity and if the number of points earned crosses a certain threshold, then the program will allow the customer's account to rise. 
