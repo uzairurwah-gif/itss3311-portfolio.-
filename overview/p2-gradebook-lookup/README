@@ -1,0 +1,4 @@
+Utilizing a dictionary-based gradebook, this program allows one to lookup a student and their grades along with calculating an average grade and determining the maximum and minimums of provided scores. If a student doesn't exist in the look, the program allows one to add the student's name and scores to calculate as well. 
+This program can be run with Visual Studio Code. 
+
+Why does it matter whether a function changes the original data or works on a copy? Sometimes a set of data is meant to be referred back to with respect to it's current state. Utilizing a copy doesn't guarantee that a set of data is the most current or accurate. 
