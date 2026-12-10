@@ -1,3 +1,5 @@
 This game program uses three reusable functions that allow a user to use their default settings or create new ones. The user accesses the functions through a number-input menu. This program can be run through Visual Studio Code. 
+AI was used while formatting the functions for this assignment. 
+
 
 How do loyalty programs decide when a customer moves up a tier? Loyalty Progrmas assign points to an account by measuring each new activity (like 100 points per dollar spent). Based on this, the program adds those points to a balance of points. Once the balance crosses a certain threshold, the account is upgraded to the next tier and points might be reset or cross over. 
